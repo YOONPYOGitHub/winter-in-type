@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+.venv/
+*.mp4
+trace-preview-*.png
+.env*
